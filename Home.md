@@ -23,6 +23,8 @@ You'll need to run that any time you have to use `dev update` since that will ov
 * Familiarity with the main dev commands - sometimes you need to do something slightly different.  These tools make a lot of assumptions, sometimes you need to use the command but slightly altered.  Since it prints out the full command you can copy that and use as a starting point.
 * Support from devops for the main dev commands: if needing help from devops, you can give them the full command being used since it prints it out.  Devops does not support these dev-* tools, if you tell them `dev-build` is not working - they will tell you tough cookies.  But if you say `dev build-app --container ...` is not working, that is something they can help you with.
 
-**Support**
+# Support & Maintenance
+
+Keep in mind this is made by and for the engineers, as basically a set of shortcuts, it is not supported by devops.
 
 If you do need help or something is not working, ask others using the tools (maybe ask in the slack channel), or dive into the code and see if you can figure out the problem. This is "dev supported / maintained" so it is up to the engineers to fix or update things when needed.
