@@ -18,3 +18,11 @@ But on top of that, I highly recommend turning on all the [Conditional Commands]
 `dev-xdebug` First - if you do not use xdebug, we highly recommend to do so!  It makes debugging in PHP so much easier.  And if you do, use the `dev-xdebug` - this is an initialization script.  It goes through all the containers, making sure xdebug is turned on for each one, and it sets up a unique port to use for each container, and sets up the config options needed in Visual Studio Code.  This is handy as it lets you run multiple xdebug listeners at the same time, so you can have one for public and one for service (for example).
 
 You'll need to run that any time you have to use `dev update` since that will overwrite the configs in all the containers being updated.
+
+**Always prints out the full command**: Note that when you run one of the commands, it will always print out the full `dev ...` command(s) that it expands to.  The reason is 2 fold:
+* Familiarity with the main dev commands - sometimes you need to do something slightly different.  These tools make a lot of assumptions, sometimes you need to use the command but slightly altered.  Since it prints out the full command you can copy that and use as a starting point.
+* Support from devops for the main dev commands: if needing help from devops, you can give them the full command being used since it prints it out.  Devops does not support these dev-* tools, if you tell them `dev-build` is not working - they will tell you tough cookies.  But if you say `dev build-app --container ...` is not working, that is something they can help you with.
+
+**Support**
+
+If you do need help or something is not working, ask others using the tools (maybe ask in the slack channel), or dive into the code and see if you can figure out the problem. This is "dev supported / maintained" so it is up to the engineers to fix or update things when needed.
