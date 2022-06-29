@@ -14,3 +14,7 @@ But on top of that, I highly recommend turning on all the [Conditional Commands]
 # Other notes
 
 `dev-test` - this is a bit of a misnomer - think of it as a quick way to SSH into a particular container, already CD'd to the source code's folder in the container.  Plus in addition it sets an alias "while you are there" so you can run `phpunit` from inside the container.
+
+`dev-xdebug` First - if you do not use xdebug, we highly recommend to do so!  It makes debugging in PHP so much easier.  And if you do, use the `dev-xdebug` - this is an initialization script.  It goes through all the containers, making sure xdebug is turned on for each one, and it sets up a unique port to use for each container, and sets up the config options needed in Visual Studio Code.  This is handy as it lets you run multiple xdebug listeners at the same time, so you can have one for public and one for service (for example).
+
+You'll need to run that any time you have to use `dev update` since that will overwrite the configs in all the containers being updated.
