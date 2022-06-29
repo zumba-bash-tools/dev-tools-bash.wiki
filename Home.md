@@ -10,3 +10,7 @@ But on top of that, I highly recommend turning on all the [Conditional Commands]
 
 * `phpunit` - This is great since the different apps have a different way to call phpunit.  This unifies it to be able to always use the same syntax for any app, just `phpunit` then whatever other arguments like relative test to specifically run.
 * `listener` and `job` - these are great too!  Imagine a world where you can just CD into a folder and run `listener` and it prints out all the listeners in that app!  (that "feature" not documented on the readme currently).  Then run again but copy/paste whatever listener you want to run at the end.
+
+# Other notes
+
+`dev-test` - this is a bit of a misnomer - think of it as a quick way to SSH into a particular container, already CD'd to the source code's folder in the container.  Plus in addition it sets an alias "while you are there" so you can run `phpunit` from inside the container.
