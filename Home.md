@@ -1,6 +1,6 @@
 Welcome to the dev-tools-bash wiki!
 
-I wanted to document a few handy things.
+I wanted to document a few handy things.  The main readme is the best reference, but it is written as a reference first, so it is easy to miss some of the best parts of these tools. So below we'll go over the parts to be sure you check out.
 
 # Recommended setup
 
