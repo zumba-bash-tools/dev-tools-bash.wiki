@@ -19,8 +19,9 @@ But on top of that, I highly recommend turning on all the [Conditional Commands]
 
   You'll need to run that any time you have to use `dev update` since that will overwrite the configs in all the containers being updated.
 
-* **Always prints out the full command**: Note that when you run one of the commands, it will always print out the full `dev ...` command(s) that it expands to.  The reason is 2 fold:
-  * Familiarity with the main dev commands - sometimes you need to do something slightly different.  These tools make a lot of assumptions, sometimes you need to use the command but slightly altered.  Since it prints out the full command you can copy that and use as a starting point.
+* **Always prints out the full command**: Note that when you run one of the commands, it will always print out the full `dev ...` command(s) that it expands to.  The reasons:
+  * Familiarity with the main dev commands - if you see the full command you may be more used to the original (instead of the actual command always being hidden).
+  * Sometimes you need to do something slightly different.  These tools make a lot of assumptions, sometimes you need to use the command but slightly altered.  Since it prints out the full command you can copy that and use as a starting point.
   * Support from devops for the main dev commands: if needing help from devops, you can give them the full command being used since it prints it out.  Devops does not support these dev-* tools, if you tell them `dev-build` is not working - they will tell you tough cookies.  But if you say `dev build-app --container ...` is not working, that is something they can help you with.
 
 # Support & Maintenance
